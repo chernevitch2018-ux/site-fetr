@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игрушки из фетра</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-wrapper">
+        <div class="bg-photo"></div>
+        <div class="bg-orbit orbit-1"></div>
+        <div class="bg-orbit orbit-2"></div>
+        <header class="header">
+            <div class="container header-inner">
+                <span class="brand">Фетр &amp; Форма</span>
+                <div class="wheel-wrap" id="wheelWrap">
+                    <svg class="color-wheel" viewBox="0 0 240 240"><g id="sectors"></g></svg>
+                    <button class="wheel-center active" id="resetBtn">Все</button>
+                    <span class="wheel-label" id="wheelLabel">Отметьте цвета фетра, которые у вас есть</span>
+                </div>
+            </div>
+        </header>
+        <section class="hero">
+            <div class="container hero-grid">
+                <div>
+                    <h1 id="title">Мягкие<br>Формы Из<br>Фетра</h1>
+                    <p class="hero-desc">Нажимайте на несколько секторов круга, чтобы отметить имеющиеся цвета и увидеть, что из них можно сшить.</p>
+                </div>
+                <div class="hero-right">
+                    <div class="hero-frame"><img src="images/гл фото.jpg" alt="" onerror="this.hidden=true"></div>
+                    <div class="hero-caption"><span class="caption-line"></span><span id="cnt">30 моделей</span></div>
+                </div>
+            </div>
+        </section>
+        <main class="catalog">
+            <div class="container">
+                <p class="empty-msg" id="emptyMsg" hidden>Пока недостаточно оттенков — отметьте на круге ещё цвета фетра, которые у вас есть.</p>
+                <div class="editorial-grid" id="grid"></div>
+            </div>
+        </main>
+    </div>
+    <button id="paw" class="paw-btn" aria-label="Сменить тему">
+        <svg viewBox="0 0 64 64" width="36" height="36" fill="currentColor">
+            <path d="M32 34c-8.5 0-16 6.5-16 14.5 0 4.5 3.5 7.5 8 7.5 2.8 0 5.3-1.2 8-1.2s5.2 1.2 8 1.2c4.5 0 8-3 8-7.5C48 40.5 40.5 34 32 34z"/>
+            <ellipse cx="14" cy="27" rx="5.5" ry="7.5" transform="rotate(-18 14 27)"/>
+            <ellipse cx="25.5" cy="18" rx="5.5" ry="8" transform="rotate(-6 25.5 18)"/>
+            <ellipse cx="38.5" cy="18" rx="5.5" ry="8" transform="rotate(6 38.5 18)"/>
+            <ellipse cx="50" cy="27" rx="5.5" ry="7.5" transform="rotate(18 50 27)"/>
+        </svg>
+    </button>
+    <script src="script.js"></script>
+</body>
+</html>
